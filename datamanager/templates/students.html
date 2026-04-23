@@ -1,0 +1,111 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}For Students - Taleem AI{% endblock %}
+
+{% block content %}
+    <!-- Hero Section for Students -->
+    <section class="bg-gradient-to-r from-green-500 to-blue-600 text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Start Your Learning Journey</h1>
+            <p class="text-xl md:text-2xl mb-8">Personalized AI-driven education in Urdu and local languages.</p>
+            <a href="{% url 'signup' %}" class="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:bg-gray-100">Sign Up Now</a>
+        </div>
+    </section>
+
+    <!-- Student Journey -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Your Learning Path</h2>
+            <div class="flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-8">
+                <div class="text-center">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-4">1</div>
+                    <p>Practice your math skills by testing yourself</p>
+                </div>
+                <i class="fas fa-arrow-right text-2xl text-gray-400 hidden md:block"></i>
+                <div class="text-center">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-4">2</div>
+                    <p>Get Personalized Tips in you Inbox</p>
+                </div>
+                <i class="fas fa-arrow-right text-2xl text-gray-400 hidden md:block"></i>
+                <div class="text-center">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-4">3</div>
+                    <p>Learn Adaptively</p>
+                </div>
+                <i class="fas fa-arrow-right text-2xl text-gray-400 hidden md:block"></i>
+                <div class="text-center">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-4">4</div>
+                    <p>Leverage AI for your progress</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Student App Mockup -->
+    <section class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-12">Learn Anytime, Anywhere</h2>
+            <div class="bg-gray-200 h-64 flex items-center justify-center rounded-lg mb-4 max-w-md mx-auto">
+                <img src="{% static 'images/students_test.jpg' %}" style="width:auto; height:800px;" alt="Student App Mockup" class="h-48 object-contain">
+            </div>
+            <p>Intuitive interface for students to learn on the go.</p>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Why Choose Taleem AI for Math Practice?</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <i class="fas fa-brain text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Active Recall Quizzes</h3>
+                    <p>Practice math effectively with MCQ quizzes designed to boost retention.</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-file-alt text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Detailed Skill Reports</h3>
+                    <p>Receive comprehensive reports on your math skills and progress.</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-robot text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">AI-Powered Analysis</h3>
+                    <p>Our AI analyzes your quiz patterns to identify strengths and weaknesses.</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-envelope text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Personalized Email Guidance</h3>
+                    <p>Get tailored guidance sent directly to your email to improve your skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">How It Works</h2>
+            <div class="flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-8">
+                <div class="text-center">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-4">1</div>
+                    <p>Sign up and start practicing math with MCQ quizzes.</p>
+                </div>
+                <i class="fas fa-arrow-right text-2xl text-gray-400 hidden md:block"></i>
+                <div class="text-center">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-4">2</div>
+                    <p>AI analyzes your quiz responses and patterns.</p>
+                </div>
+                <i class="fas fa-arrow-right text-2xl text-gray-400 hidden md:block"></i>
+                <div class="text-center">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-4">3</div>
+                    <p>Receive detailed reports on your math skills and progress.</p>
+                </div>
+                <i class="fas fa-arrow-right text-2xl text-gray-400 hidden md:block"></i>
+                <div class="text-center">
+                    <div class="bg-blue-600 text-white rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-4">4</div>
+                    <p>Get personalized guidance sent to your email to help you improve.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}

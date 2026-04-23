@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="max-w-2xl mx-auto">
+    <h1 class="text-3xl font-bold text-center mb-8 text-blue-600">Your Test Results</h1>
+    {% if messages %}
+                {% for message in messages %}
+                    <div class="mb-4 p-3 rounded {% if message.tags == 'error' %}bg-red-100 text-red-700{% else %}bg-green-100 text-green-700{% endif %}">
+                        {{ message }}
+                    </div>
+                {% endfor %}
+    {% endif %}
+    <div class="bg-white p-6 rounded-lg shadow-lg border border-gray-200 text-center">
+        <p class="text-lg mb-4">Hello, {{ user.username }}!</p>
+        <p class="text-xl font-semibold mb-4">Topic: {{ response.topic }}</p>
+        <p class="text-2xl font-bold text-green-600">Your Score: {{ response.score }}</p>
+        <p class="text-gray-600 mt-4">Thank you for completing the entry test. Your results have been recorded. Be patient and your report willbe in your inbox in 10 sec.</p>
+    </div>
+</div>
+{% endblock %}

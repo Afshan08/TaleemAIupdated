@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Leaderboard - TaleemAI{% endblock %}
+
+{% block content %}
+<div class="max-w-4xl mx-auto">
+    <h1 class="text-3xl font-bold text-center mb-8 text-blue-600">Leaderboard</h1>
+
+    <table class="min-w-full bg-white border border-gray-300 rounded-lg shadow-md">
+        <thead>
+            <tr class="bg-blue-600 text-white">
+                <th class="py-3 px-6 text-left">Rank</th>
+                <th class="py-3 px-6 text-left">Username</th>
+                <th class="py-3 px-6 text-left">Score</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for entry in leaderboard %}
+            <tr class="{% if entry.is_current_user %}bg-yellow-100 font-semibold{% else %}border-b border-gray-200{% endif %}">
+                <td class="py-3 px-6">{{ forloop.counter }}</td>
+                <td class="py-3 px-6">{{ entry.username }}</td>
+                <td class="py-3 px-6">{{ entry.score }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <div class="mt-6 p-4 bg-gray-100 rounded-lg text-center">
+        <p class="text-lg">
+            Your Rank: <span class="font-bold">{{ user_rank }}</span><br>
+            Your Score: <span class="font-bold">{{ user_score }}</span>
+        </p>
+    </div>
+</div>
+{% endblock %}
